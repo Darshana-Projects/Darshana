@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darshana D. | Aspiring Data Analyst</title>
+<meta name="description" content="Portfolio of Darshana D., B.Sc. Data Science student and aspiring Data Analyst from Tirunelveli, Tamil Nadu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23120a22'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23b66dff'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05030b;--p:#a855f7;--p2:#7c3aed;--b:#38bdf8;--tx:#ece8f6;--mu:#a79fbd;--glass:rgba(28,16,52,.55);--bd:rgba(168,85,247,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font-family:'DM Sans',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+#bg{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+.beam{position:fixed;z-index:-1;width:2px;height:40vh;background:linear-gradient(transparent,var(--p),var(--b),transparent);filter:blur(1px);opacity:.0;animation:beam 9s linear infinite}
+.beam:nth-of-type(2){left:22%;animation-delay:0s}.beam:nth-of-type(3){left:61%;animation-delay:3.5s}.beam:nth-of-type(4){left:86%;animation-delay:6s}
+@keyframes beam{0%{top:-45vh;opacity:0}15%{opacity:.5}85%{opacity:.5}100%{top:110vh;opacity:0}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw;background:rgba(5,3,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+.logo{font-family:'Sora';font-weight:800;font-size:1.15rem;background:linear-gradient(90deg,var(--p),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:1.3rem;font-size:.92rem}
+.links a{color:var(--mu);transition:.25s}.links a:hover{color:#fff;text-shadow:0 0 12px var(--p)}
+#menu{display:none;background:none;border:1px solid var(--bd);color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer}
+section{padding:6.5rem 5vw 1rem;max-width:1180px;margin:auto;position:relative}
+section::after{content:"";display:block;height:1px;margin-top:5rem;background:linear-gradient(90deg,transparent,var(--p),var(--b),transparent);opacity:.35}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.6rem}
+.sub{color:var(--mu);max-width:60ch;margin-bottom:2.2rem}
+.glass{background:var(--glass);border:1px solid var(--bd);border-radius:20px;backdrop-filter:blur(14px);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+/* hero */
+#hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding-top:7rem}
+#hero h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:800;letter-spacing:-.02em;background:linear-gradient(100deg,#fff 20%,#c084fc 60%,var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(168,85,247,.3)}
+.role{color:var(--b);font-weight:500;margin:.9rem 0 .4rem;font-size:clamp(1rem,2.2vw,1.2rem)}
+.tag{font-size:1.15rem;color:var(--mu);font-style:italic;margin-bottom:1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:999px;border:1px solid var(--bd);background:rgba(168,85,247,.1);font-weight:700;transition:.3s;cursor:pointer;color:#fff;font-size:.95rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 26px rgba(168,85,247,.55);border-color:var(--p)}
+.btn.main{background:linear-gradient(90deg,var(--p2),var(--p));border-color:transparent}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.scene{perspective:900px;height:min(440px,80vw);display:grid;place-items:center}
+.stage{position:relative;width:min(380px,78vw);height:min(380px,78vw);transform-style:preserve-3d;animation:tilt 14s ease-in-out infinite alternate}
+@keyframes tilt{from{transform:rotateX(62deg) rotateZ(-8deg) rotateY(0)}to{transform:rotateX(18deg) rotateZ(8deg) rotateY(0)}}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--p);box-shadow:0 0 22px var(--p),inset 0 0 22px var(--p);animation:spin 12s linear infinite}
+.ring.r2{inset:11%;border-color:var(--b);box-shadow:0 0 22px var(--b),inset 0 0 22px var(--b);animation:spin2 9s linear infinite}
+.ring.r3{inset:24%;border-style:dashed;animation-duration:16s}
+@keyframes spin{to{transform:rotateZ(360deg)}}@keyframes spin2{to{transform:rotateZ(-360deg)}}
+.orb{position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 16px 4px var(--b)}
+.cubewrap{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d}
+.cube{width:112px;height:112px;position:relative;transform-style:preserve-3d;animation:cube 16s linear infinite;transform:translateZ(0)}
+@keyframes cube{to{transform:rotateX(360deg) rotateY(360deg)}}
+.cube div{position:absolute;inset:0;border:1.5px solid var(--b);background:rgba(56,189,248,.07);box-shadow:inset 0 0 22px rgba(168,85,247,.5);display:grid;place-items:center;backface-visibility:visible}
+.cube svg{width:64px;height:64px;stroke:#d8b4fe;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px var(--p))}
+.cube div:nth-child(1){transform:translateZ(56px)}.cube div:nth-child(2){transform:rotateY(180deg) translateZ(56px)}.cube div:nth-child(3){transform:rotateY(90deg) translateZ(56px)}.cube div:nth-child(4){transform:rotateY(-90deg) translateZ(56px)}.cube div:nth-child(5){transform:rotateX(90deg) translateZ(56px)}.cube div:nth-child(6){transform:rotateX(-90deg) translateZ(56px)}
+.info{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.card{padding:1.2rem 1.3rem;transition:transform .2s,box-shadow .3s,border-color .3s;transform-style:preserve-3d;will-change:transform}
+.card:hover{border-color:var(--p);box-shadow:0 0 30px rgba(168,85,247,.35)}
+.info .card small{display:block;color:var(--mu);font-size:.8rem}.info .card b{font-size:.98rem;word-break:break-all;font-weight:700}
+.info .card b.big{font-family:'Sora';font-size:1.7rem;color:var(--b)}
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem}
+.about p{color:#d6d0e6;margin-bottom:1rem}
+.facts div{padding:.7rem 0;border-bottom:1px solid var(--bd)}.facts small{color:var(--mu);display:block}
+/* learning */
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.learn h3{font-size:1.2rem;margin-bottom:.2rem}
+.learn span{color:var(--b);font-size:.85rem;font-weight:500}
+.bar{height:9px;border-radius:9px;background:rgba(255,255,255,.08);margin-top:1rem;overflow:hidden}
+.bar i{display:block;height:100%;width:40%;border-radius:9px;background:linear-gradient(90deg,var(--p2),var(--b),var(--p2));background-size:200% 100%;animation:flow 2.6s linear infinite,pulse 3.2s ease-in-out infinite}
+@keyframes flow{to{background-position:-200% 0}}@keyframes pulse{50%{width:68%}}
+/* arsenal */
+.arsenal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1rem}
+.tech{text-align:center;cursor:pointer;padding:1.4rem 1rem}
+.tech .ic{width:58px;height:58px;margin:0 auto .8rem;display:grid;place-items:center;transition:transform .4s}
+.tech img,.tech svg.db{width:100%;height:100%;object-fit:contain}
+.tech:hover .ic,.tech.on .ic{transform:translateZ(40px) scale(1.18) rotate(-4deg);filter:drop-shadow(0 0 14px var(--p))}
+.tech h3{font-size:1rem}.tech p{color:var(--mu);font-size:.82rem;max-height:0;opacity:0;overflow:hidden;transition:.4s}
+.tech:hover p,.tech.on p{max-height:90px;opacity:1;margin-top:.4rem}
+.badge{font-family:'Sora';font-weight:800;color:var(--p);font-size:1.5rem}
+/* stack */
+.stack{border-left:3px solid var(--p);border-radius:6px 20px 20px 6px;display:grid;grid-template-columns:200px 1fr;margin-bottom:1rem;background:linear-gradient(90deg,rgba(124,58,237,.18),rgba(10,6,20,.6))}
+.stack h3{padding:1.4rem;display:flex;align-items:center;font-size:1.05rem;border-right:1px dashed var(--bd)}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;padding:1.1rem 1.3rem}
+.chip{display:flex;align-items:center;gap:.55rem;padding:.45rem .9rem;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);font-size:.9rem;transition:.25s}
+.chip:hover{border-color:var(--b);transform:translateY(-2px)}
+.chip .ic{width:22px;height:22px;display:grid;place-items:center}.chip img,.chip svg.db{width:22px;height:22px}
+.chip .badge{font-size:.9rem}
+/* projects */
+.proj{display:flex;flex-direction:column;gap:.9rem;padding:1.8rem;min-height:340px}
+.proj .top{height:120px;border-radius:14px;background:radial-gradient(circle at 30% 30%,rgba(168,85,247,.55),transparent 60%),radial-gradient(circle at 80% 70%,rgba(56,189,248,.45),transparent 55%),#0d0719;display:grid;place-items:center;font-family:'Sora';font-weight:800;font-size:1.5rem;transform:translateZ(30px)}
+.pills{display:flex;flex-wrap:wrap;gap:.5rem}.pills span{font-size:.78rem;padding:.2rem .7rem;border-radius:99px;border:1px solid var(--bd);color:#d8b4fe}
+.proj p{color:var(--mu);flex:1}.proj .btns{margin-top:auto}.btn.sm{padding:.55rem 1.1rem;font-size:.85rem}
+.note{font-size:.8rem;color:var(--mu)}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+/* interests/strengths */
+.int{padding:1.4rem;display:flex;align-items:center;gap:1rem}
+.int svg{width:34px;height:34px;flex:none;stroke:var(--b);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px var(--b))}
+.str{padding:1.6rem;text-align:center}.str svg{width:40px;height:40px;stroke:var(--p);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:.7rem;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+/* github */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:1rem}
+.stats .card b{display:block;font-family:'Sora';font-size:1.8rem;color:var(--b)}.stats small{color:var(--mu)}
+#heat{padding:1.3rem;overflow-x:auto}
+.hm{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,11px);gap:3px;width:max-content}
+.hm i{width:11px;height:11px;border-radius:3px;background:rgba(255,255,255,.06)}
+.hm i[data-l="1"]{background:#4c1d95}.hm i[data-l="2"]{background:#7c3aed}.hm i[data-l="3"]{background:#a855f7}.hm i[data-l="4"]{background:#d8b4fe}
+.gh2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.gh2 h3{font-size:1.05rem;margin-bottom:.8rem}.gh2 ul{list-style:none;font-size:.9rem}
+.gh2 li{padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;gap:1rem;color:#d6d0e6}.gh2 li span{color:var(--mu);font-size:.8rem;white-space:nowrap}.gh2 li a:hover{color:var(--b)}
+/* quote */
+.qwrap{text-align:center}
+.quote{max-width:760px;margin:auto;padding:3rem 2rem;border-color:var(--p);box-shadow:0 0 50px rgba(168,85,247,.4),inset 0 0 40px rgba(168,85,247,.12);animation:glow 4s ease-in-out infinite alternate}
+@keyframes glow{to{box-shadow:0 0 85px rgba(168,85,247,.65),inset 0 0 50px rgba(56,189,248,.14)}}
+#q{font-family:'Sora';font-size:clamp(1.3rem,3.4vw,2rem);font-weight:600;transition:opacity .6s,transform .6s;min-height:3.4em;display:grid;place-items:center}
+#q.out{opacity:0;transform:translateY(10px)}
+.quote .btn{margin-top:1.4rem}
+/* contact */
+.cc{display:flex;gap:1rem;align-items:center;padding:1.4rem}.cc svg{width:30px;height:30px;fill:var(--p);flex:none}.cc small{color:var(--mu);display:block}.cc b{word-break:break-all;font-size:.95rem}
+footer{text-align:center;padding:2.5rem 5vw 3rem;color:var(--mu)}
+footer p:first-child{font-style:italic;color:#d6d0e6;max-width:560px;margin:auto auto .6rem}
+.soc{display:flex;gap:1rem;justify-content:center;margin-top:1rem}.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--bd);transition:.3s}.soc a:hover{box-shadow:0 0 20px var(--p);transform:translateY(-3px)}.soc svg{width:20px;height:20px;fill:#fff}
+@media(max-width:900px){#hero{grid-template-columns:1fr;text-align:center}.btns{justify-content:center}.info{grid-template-columns:1fr 1fr}.about,.gh2{grid-template-columns:1fr}.stack{grid-template-columns:1fr}.stack h3{border-right:0;border-bottom:1px dashed var(--bd);padding:1rem 1.3rem}
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(5,3,11,.96);padding:1rem 5vw 1.4rem;gap:.9rem;border-bottom:1px solid var(--bd)}.links.open{display:flex}#menu{display:block}}
+@media(max-width:480px){.info{grid-template-columns:1fr}section{padding-top:5.5rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<i class="beam"></i><i class="beam"></i><i class="beam"></i>
+<nav>
+  <a href="#hero" class="logo">Darshana D.</a>
+  <button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#learning">Learning</a><a href="#arsenal">Tech</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <div>
+    <h1>DARSHANA D.</h1>
+    <p class="role">B.Sc. Data Science Student | Aspiring Data Analyst</p>
+    <p class="tag">“Turning Data Into Meaningful Insights.”</p>
+    <div class="btns">
+      <a class="btn" href="https://github.com/Darshana-Projects" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/darshana-d-7784a53b4/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+      <a class="btn main" href="#contact">Contact Me</a>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="stage">
+      <div class="ring"><i class="orb"></i></div>
+      <div class="ring r2"><i class="orb" style="background:var(--p);box-shadow:0 0 16px 4px var(--p)"></i></div>
+      <div class="ring r3"></div>
+      <div class="cubewrap"><div class="cube">
+        <div><svg viewBox="0 0 48 48"><path d="M8 40V8M8 40h34M16 34V24M25 34V14M34 34V20"/></svg></div>
+        <div><svg viewBox="0 0 48 48"><path d="M6 36l10-12 8 7 10-16 8 9"/><circle cx="16" cy="24" r="2"/><circle cx="34" cy="15" r="2"/></svg></div>
+        <div><svg viewBox="0 0 48 48"><ellipse cx="24" cy="12" rx="14" ry="5"/><path d="M10 12v24c0 3 6 5 14 5s14-2 14-5V12M10 24c0 3 6 5 14 5s14-2 14-5"/></svg></div>
+        <div><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="9" cy="12" r="3"/><circle cx="39" cy="12" r="3"/><circle cx="9" cy="37" r="3"/><circle cx="39" cy="37" r="3"/><path d="M11 14l9 7M37 14l-9 7M11 35l9-7M37 35l-9-7"/></svg></div>
+        <div><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14"/><path d="M24 24V10M24 24l11 8"/></svg></div>
+        <div><svg viewBox="0 0 48 48"><path d="M18 14L6 24l12 10M30 14l12 10-12 10M27 10l-6 28"/></svg></div>
+      </div></div>
+    </div>
+  </div>
+  <div class="info">
+    <div class="card glass tilt"><small>Profile Views</small><b class="big" id="views">…</b></div>
+    <a class="card glass tilt" href="mailto:darshanads2025@gmail.com"><small>Email</small><b>darshanads2025@gmail.com</b></a>
+    <a class="card glass tilt" href="https://www.linkedin.com/in/darshana-d-7784a53b4/" target="_blank" rel="noopener"><small>LinkedIn</small><b>darshana-d</b></a>
+    <a class="card glass tilt" href="https://github.com/Darshana-Projects" target="_blank" rel="noopener"><small>GitHub</small><b>Darshana-Projects</b></a>
+  </div>
+</section>
+
+<section id="about" class="rv">
+  <h2>About Me</h2><p class="sub">Data, curiosity and creativity.</p>
+  <div class="about">
+    <div class="glass card" style="padding:2rem">
+      <p>I am a motivated B.Sc. Data Science student with a strong interest in Data Analytics and Data Visualization. I am continuously building my skills in Python, SQL, and data-driven technologies through academic learning, online courses, and practical projects.</p>
+      <p>I am passionate about transforming data into meaningful insights that support better decision-making. My areas of interest include Data Analytics, Artificial Intelligence, and Data Visualization.</p>
+      <p>In addition to technical skills, I have an interest in article writing, Canva-based content creation, and creative design.</p>
+      <p style="margin:0">I am continuously learning and looking for opportunities to improve my knowledge, collaborate, and grow as a future Data Analyst.</p>
+    </div>
+    <div class="glass card facts" style="padding:1.5rem 2rem">
+      <div><small>Studying</small>B.Sc. Data Science</div><div><small>Goal</small>Data Analyst</div><div><small>Location</small>Tirunelveli, Tamil Nadu, India</div><div style="border:0"><small>Also enjoys</small>Article writing, Canva, Creative design</div>
+    </div>
+  </div>
+</section>
+
+<section id="learning" class="rv">
+  <h2>Currently Learning</h2><p class="sub">Skills in progress. No scores, just steady growth.</p>
+  <div class="grid4" id="learnGrid"></div>
+</section>
+
+<section id="arsenal" class="rv">
+  <h2>Interactive Tech Arsenal</h2><p class="sub">Hover or tap a card to see how I use each technology.</p>
+  <div class="arsenal" id="arsenalGrid"></div>
+</section>
+
+<section id="stack" class="rv">
+  <h2>Technical Stack</h2><p class="sub">My toolkit, grouped by purpose.</p>
+  <div id="stackList"></div>
+</section>
+
+<section id="projects" class="rv">
+  <h2>Featured Projects</h2><p class="sub">Things I have built while learning.</p>
+  <div class="g2">
+    <article class="glass card proj tilt">
+      <div class="top">ShopSense AI</div>
+      <h3>ShopSense AI</h3>
+      <p>A mobile-friendly e-commerce storefront prototype designed to make product discovery simpler through search, category browsing, wishlist and cart features.</p>
+      <div class="pills"><span>Search</span><span>Categories</span><span>Wishlist</span><span>Cart</span></div>
+      <div class="btns"><a class="btn main sm" href="https://darshana-projects.github.io/shopsense-AI/" target="_blank" rel="noopener">Live Demo</a><a class="btn sm" id="gh-shop" href="https://github.com/Darshana-Projects?tab=repositories" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+    <article class="glass card proj tilt">
+      <div class="top">EduGenie</div>
+      <h3>EduGenie</h3>
+      <p>An AI-powered educational chatbot project designed to provide an interactive learning experience.</p>
+      <div class="pills"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Gemini API</span></div>
+      <div class="btns"><a class="btn sm" id="gh-edu" href="https://github.com/Darshana-Projects?tab=repositories" target="_blank" rel="noopener">GitHub</a></div>
+      <p class="note">Demo and repository links will be added when they are published.</p>
+    </article>
+  </div>
+</section>
+
+<section id="interests" class="rv">
+  <h2>My Interests</h2><p class="sub">What keeps me curious.</p>
+  <div class="grid4" id="intGrid"></div>
+</section>
+
+<section id="strengths" class="rv">
+  <h2>Strengths</h2><p class="sub">How I like to work and grow.</p>
+  <div class="grid4" id="strGrid"></div>
+</section>
+
+<section id="github" class="rv">
+  <h2>GitHub Activity</h2>
+  <p class="sub">Live data from <a href="https://github.com/Darshana-Projects" target="_blank" rel="noopener" style="color:var(--b)">github.com/Darshana-Projects</a>. I recently started on GitHub, so numbers are small today. The graph updates automatically as I contribute to repositories.</p>
+  <div class="stats">
+    <div class="card glass"><b id="s-repos">–</b><small>Public repositories</small></div>
+    <div class="card glass"><b id="s-contrib">–</b><small>Contributions, last year</small></div>
+    <div class="card glass"><b id="s-stars">–</b><small>Stars earned</small></div>
+    <div class="card glass"><b id="s-fol">–</b><small>Followers</small></div>
+  </div>
+  <div class="glass" id="heat"><div id="hm-msg" class="note">Loading contribution graph…</div></div>
+  <div class="gh2">
+    <div class="glass card"><h3>Public repositories</h3><ul id="repoList"><li>Loading…</li></ul></div>
+    <div class="glass card"><h3>Recent activity</h3><ul id="actList"><li>Loading…</li></ul></div>
+  </div>
+  <p style="margin-top:1.2rem"><a class="btn" href="https://github.com/Darshana-Projects" target="_blank" rel="noopener">Open GitHub profile</a></p>
+</section>
+
+<section id="quote" class="rv qwrap">
+  <h2>Developer Quote</h2><p class="sub" style="margin-inline:auto">A little motivation, refreshed regularly.</p>
+  <div class="glass quote"><div id="q" aria-live="polite"></div><button class="btn" id="qBtn">Another quote</button></div>
+</section>
+
+<section id="contact" class="rv">
+  <h2>Contact</h2><p class="sub">Open to opportunities, collaboration and conversation.</p>
+  <div class="grid4" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+    <a class="glass card cc tilt" href="mailto:darshanads2025@gmail.com"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2z" fill="none" stroke="var(--p)" stroke-width="2"/><path d="M2 6l10 8 10-8" fill="none" stroke="var(--p)" stroke-width="2"/></svg><div><small>Email</small><b>darshanads2025@gmail.com</b></div></a>
+    <a class="glass card cc tilt" href="https://github.com/Darshana-Projects" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><div><small>GitHub</small><b>github.com/Darshana-Projects</b></div></a>
+    <a class="glass card cc tilt" href="https://www.linkedin.com/in/darshana-d-7784a53b4/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><div><small>LinkedIn</small><b>darshana-d-7784a53b4</b></div></a>
+  </div>
+</section>
+
+<footer>
+  <p>“The future belongs to those who keep learning, building and making ideas real.”</p>
+  <p>Crafted with curiosity &amp; code by Darshana D.</p>
+  <div class="soc">
+    <a href="https://github.com/Darshana-Projects" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+    <a href="https://www.linkedin.com/in/darshana-d-7784a53b4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+  </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const DV='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/';
+const dv=(n,v='original')=>DV+n+'/'+n+'-'+v+'.svg';
+const si=(n,c)=>'https://cdn.simpleicons.org/'+n+'/'+c;
+const T={
+ Python:{u:[dv('python')],d:'My main language for data analysis and learning projects.'},
+ Java:{u:[dv('java')],d:'Object-oriented programming and core problem solving.'},
+ SQL:{db:1,d:'Querying and organising data in relational databases.'},
+ HTML:{u:[dv('html5')],d:'Semantic structure for every web page I build.'},
+ CSS:{u:[dv('css3')],d:'Layouts, responsive design and visual styling.'},
+ JavaScript:{u:[dv('javascript')],d:'Adds interactivity to the web projects I create.'},
+ 'Node.js':{u:[dv('nodejs')],d:'Runs the server side of my JavaScript projects.'},
+ 'Express.js':{u:[si('express','ffffff'),dv('express')],d:'Lightweight framework for building APIs and servers.'},
+ MongoDB:{u:[dv('mongodb')],d:'Flexible NoSQL database for app data.'},
+ Git:{u:[dv('git')],d:'Version control to track and manage my code.'},
+ GitHub:{u:[si('github','ffffff'),dv('github')],d:'Hosts my repositories and project pages.'},
+ Excel:{u:[si('microsoftexcel','217346'),dv('excel')],d:'Spreadsheets for cleaning and summarising data.'},
+ R:{u:[dv('r')],d:'Statistical computing and data exploration.'},
+ 'Adobe Photoshop':{u:[dv('photoshop','plain')],d:'Image editing for creative design work.'},
+ Canva:{u:[dv('canva'),si('canva','00C4CC')],d:'Quick, polished content and design creation.'}
+};
+const DB='<svg class="db" viewBox="0 0 48 48" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"><ellipse cx="24" cy="11" rx="15" ry="6"/><path d="M9 11v26c0 3.3 6.7 6 15 6s15-2.7 15-6V11M9 24c0 3.3 6.7 6 15 6s15-2.7 15-6"/></svg>';
+function logo(n){const t=T[n];if(t.db)return DB;return `<img src="${t.u[0]}" alt="${n} logo" loading="lazy" data-n="${n}" data-i="0" onerror="fb(this)">`}
+function fb(img){const n=img.dataset.n,i=+img.dataset.i+1,u=T[n].u;if(i<u.length){img.dataset.i=i;img.src=u[i]}else{img.outerHTML=`<span class="badge">${n.slice(0,2)}</span>`}}
+$('#arsenalGrid').innerHTML=Object.keys(T).map(n=>`<div class="glass card tech tilt" tabindex="0"><div class="ic">${logo(n)}</div><h3>${n}</h3><p>${T[n].d}</p></div>`).join('');
+const S=[['Languages',['Python','Java','SQL','R']],['Frontend',['HTML','CSS','JavaScript']],['Backend & Database',['Node.js','Express.js','MongoDB']],['Tools & Design',['Git','GitHub','Excel','Canva','Adobe Photoshop']]];
+$('#stackList').innerHTML=S.map(([c,l])=>`<div class="stack glass"><h3>${c}</h3><div class="chips">${l.map(n=>`<div class="chip"><span class="ic">${logo(n)}</span>${n}</div>`).join('')}</div></div>`).join('');
+$('#learnGrid').innerHTML=[['Python','Writing scripts and analysing data'],['SQL','Querying and joining tables'],['Data Analytics','Finding patterns and answers'],['Data Visualization','Turning numbers into visuals']].map(([n,d])=>`<div class="glass card learn tilt"><h3>${n}</h3><span>Currently Learning</span><p class="note" style="margin-top:.5rem">${d}</p><div class="bar"><i></i></div></div>`).join('');
+const ico={a:'<path d="M4 20V4M4 20h16M9 16v-5M14 16V8M19 16v-3"/>',b:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',c:'<path d="M3 17l5-6 4 3 8-9"/><circle cx="8" cy="11" r="1.5"/><circle cx="20" cy="5" r="1.5"/>',d:'<path d="M10 3h4l1 4a6 6 0 1 1-6 0z"/><path d="M12 12v4"/>',e:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',f:'<path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/>',g:'<path d="M12 3a6 6 0 0 0-4 10.5V17h8v-3.5A6 6 0 0 0 12 3zM9 21h6"/>',h:'<path d="M5 12l4 4 10-10"/>',i:'<path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>',j:'<path d="M14 4l6 6-10 10H4v-6z"/>'};
+const sv=k=>`<svg viewBox="0 0 24 24">${ico[k]}</svg>`;
+$('#intGrid').innerHTML=[['a','Data Analytics'],['b','Artificial Intelligence'],['c','Data Visualization'],['d','Problem Solving'],['e','Technology Exploration'],['j','Creative Design']].map(([k,n])=>`<div class="glass card int tilt">${sv(k)}<h3 style="font-size:1.02rem">${n}</h3></div>`).join('');
+$('#strGrid').innerHTML=[['g','Continuous Learner'],['a','Analytical Thinker'],['f','Creative Problem Solver'],['h','Self-Motivated']].map(([k,n])=>`<div class="glass card str tilt">${sv(k)}<h3 style="font-size:1.05rem">${n}</h3></div>`).join('');
+
+/* nav */
+const mb=$('#menu'),lk=$('#links');
+mb.onclick=()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+lk.querySelectorAll('a').forEach(a=>a.onclick=()=>{lk.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+/* reveal */
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* tilt + tap */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.tilt');document.querySelectorAll('.tilt.hv').forEach(x=>{if(x!==c){x.classList.remove('hv');x.style.transform=''}});if(!c||e.pointerType==='touch')return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;c.classList.add('hv');c.style.transform=`perspective(800px) rotateY(${px*12}deg) rotateX(${-py*12}deg) translateY(-4px)`});
+document.addEventListener('pointerleave',()=>document.querySelectorAll('.tilt.hv').forEach(x=>{x.classList.remove('hv');x.style.transform=''}),true);
+document.querySelectorAll('.tech').forEach(t=>t.addEventListener('click',()=>{const on=t.classList.contains('on');document.querySelectorAll('.tech.on').forEach(x=>x.classList.remove('on'));if(!on)t.classList.add('on')}));
+/* particles */
+(()=>{const c=$('#bg'),x=c.getContext('2d');let w,h,P=[];const rs=()=>{w=c.width=innerWidth;h=c.height=innerHeight;P=Array.from({length:Math.min(70,Math.floor(w/18))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+.4,v:Math.random()*.25+.05,c:Math.random()>.5?'168,85,247':'56,189,248',a:Math.random()*.5+.2}))};rs();addEventListener('resize',rs);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){return}
+(function f(){x.clearRect(0,0,w,h);const g=x.createRadialGradient(w*.8,h*.1,0,w*.8,h*.1,w*.7);g.addColorStop(0,'rgba(88,28,135,.22)');g.addColorStop(1,'transparent');x.fillStyle=g;x.fillRect(0,0,w,h);P.forEach(p=>{p.y-=p.v;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${p.c},${p.a})`;x.shadowBlur=10;x.shadowColor=`rgb(${p.c})`;x.fill()});requestAnimationFrame(f)})()})();
+/* quotes */
+const Q=['Code. Learn. Build. Repeat.','Every expert was once a beginner.','Great things are built one line of code at a time.','Turning curiosity into creativity through code.','Learning today, building tomorrow.','Small steps in code lead to big steps in skill.','Data tells a story. Learn to read it.'];
+let qi=-1,qt;const q=$('#q');
+function nq(){let n;do{n=Math.floor(Math.random()*Q.length)}while(n===qi);qi=n;q.classList.add('out');setTimeout(()=>{q.textContent='“'+Q[qi]+'”';q.classList.remove('out')},600);clearInterval(qt);qt=setInterval(nq,6000)}
+$('#qBtn').onclick=nq;q.textContent='“'+Q[0]+'”';qi=0;qt=setInterval(nq,6000);
+/* profile views: real shared counter (counterapi.dev), counted once per browser session */
+(async()=>{const el=$('#views');try{const first=!sessionStorage.getItem('v');const r=await fetch('https://api.counterapi.dev/v1/darshana-d-portfolio/visits/'+(first?'up':''));if(!r.ok)throw 0;const d=await r.json();if(typeof d.count!=='number')throw 0;sessionStorage.setItem('v','1');el.textContent=d.count.toLocaleString()}catch(e){el.textContent='Unavailable';el.style.fontSize='1rem'}})();
+/* github */
+const U='Darshana-Projects',ago=d=>{const s=(Date.now()-new Date(d))/864e5;return s<1?'today':s<2?'yesterday':Math.floor(s)+' days ago'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(async()=>{
+ try{const[u,r]=await Promise.all([fetch('https://api.github.com/users/'+U).then(x=>x.json()),fetch('https://api.github.com/users/'+U+'/repos?per_page=100&sort=updated').then(x=>x.json())]);
+  if(!Array.isArray(r))throw 0;
+  $('#s-repos').textContent=u.public_repos??r.length;$('#s-fol').textContent=u.followers??0;
+  $('#s-stars').textContent=r.reduce((a,b)=>a+b.stargazers_count,0);
+  $('#repoList').innerHTML=r.length?r.slice(0,6).map(p=>`<li><a href="${p.html_url}" target="_blank" rel="noopener">${esc(p.name)}</a><span>${esc(p.language||'')}★ ${p.stargazers_count}</span></li>`).join(''):'<li>No public repositories yet.</li>';
+  const f=k=>r.find(p=>p.name.toLowerCase().replace(/[^a-z]/g,'').includes(k));
+  const a=f('shopsense'),b=f('edugenie');if(a)$('#gh-shop').href=a.html_url;if(b)$('#gh-edu').href=b.html_url;
+ }catch(e){['#s-repos','#s-stars','#s-fol'].forEach(i=>$(i).textContent='–');$('#repoList').innerHTML='<li>Repository data is unavailable right now. <a href="https://github.com/'+U+'?tab=repositories" target="_blank" rel="noopener" style="color:var(--b)">View on GitHub</a></li>'}
+ try{const ev=await fetch('https://api.github.com/users/'+U+'/events/public?per_page=8').then(x=>x.json());if(!Array.isArray(ev))throw 0;
+  const nm={PushEvent:'Pushed to',CreateEvent:'Created',WatchEvent:'Starred',ForkEvent:'Forked',IssuesEvent:'Issue in',PullRequestEvent:'Pull request in'};
+  $('#actList').innerHTML=ev.length?ev.slice(0,6).map(e=>`<li><a href="https://github.com/${e.repo.name}" target="_blank" rel="noopener">${nm[e.type]||e.type.replace('Event','')} ${esc(e.repo.name.split('/')[1])}</a><span>${ago(e.created_at)}</span></li>`).join(''):'<li>No public activity yet. It will appear here as I contribute.</li>';
+ }catch(e){$('#actList').innerHTML='<li>Activity is unavailable right now. <a href="https://github.com/'+U+'" target="_blank" rel="noopener" style="color:var(--b)">View on GitHub</a></li>'}
+ try{const d=await fetch('https://github-contributions-api.jogruber.de/v4/'+U+'?y=last').then(x=>x.json());if(!d.contributions)throw 0;
+  const days=d.contributions,pad=new Date(days[0].date).getDay();
+  $('#heat').innerHTML='<div class="hm">'+'<i style="visibility:hidden"></i>'.repeat(pad)+days.map(x=>`<i data-l="${x.level}" title="${x.count} contributions on ${x.date}"></i>`).join('')+'</div>';
+  $('#s-contrib').textContent=d.total?Object.values(d.total)[0]:days.reduce((a,b)=>a+b.count,0);
+  $('#heat').scrollLeft=$('#heat').scrollWidth;
+ }catch(e){$('#s-contrib').textContent='–';$('#heat').innerHTML='<p class="note">The contribution graph could not be loaded right now. <a href="https://github.com/'+U+'" target="_blank" rel="noopener" style="color:var(--b)">See my activity on GitHub</a>. It updates as I contribute to repositories.</p>'}
+})();
+</script>
+</body>
+</html>
